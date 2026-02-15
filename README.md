@@ -332,8 +332,8 @@ This project is created for educational purposes as part of BITS Pilani M.Tech (
 
 ## 👨‍💻 Author
 
-**[Your Name]**  
-M.Tech (AIML/DSE) - BITS Pilani  
+KAAVIYA 
+M.Tech (AIML) - BITS Pilani  
 Assignment 2 - Machine Learning  
 
 ---
@@ -350,8 +350,8 @@ Assignment 2 - Machine Learning
 ## 📞 Contact
 
 For questions or feedback:
-- GitHub: [YOUR_GITHUB_USERNAME]
-- Email: [YOUR_EMAIL]
+- GitHub:https://github.com/KAAVIYA5488/credit-card-ml-project
+- Email: 2024ad05488@wilp.bits-pilani.ac.in
 
 ---
 
